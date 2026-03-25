@@ -1,0 +1,47 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  padding: 1.5rem 2rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg-color);
+  /* The glass effect will be applied directly to header-content */
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  /* removing border as it's already in the glass-panel class */
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  letter-spacing: -0.025em;
+}
+
+.logo-icon {
+  color: var(--primary-color);
+}
+
+.logo-link h1 {
+  font-size: inherit;
+  font-weight: inherit;
+  margin: 0;
+}
+
+.main-content {
+  flex: 1;
+}
